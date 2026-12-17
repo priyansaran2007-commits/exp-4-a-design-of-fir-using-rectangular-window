@@ -42,6 +42,7 @@ ylabel( 'Magnitude in dB');
 title('Frequency Response of FIR LPF using Rectangular Window');
 
 #CALCULATIONS :
+
 <img width="814" height="1280" alt="image" src="https://github.com/user-attachments/assets/e77a7886-b0fb-4ee7-afe2-b4a8531f8477" />
 <img width="1280" height="794" alt="image" src="https://github.com/user-attachments/assets/317f823b-99c2-4c0b-8ab9-5d533ae6b59a" />
 
