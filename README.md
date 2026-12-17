@@ -23,7 +23,7 @@ h = hd .* w;
 
 figure; subplot(2, 1, 1); plot2d3(0:N-1, h); plot(0:N-1, h, 'ro'); xtitle('Impulse Response', 'n', 'h(n)'); xgrid(1);
 
-subplot(2, 1, 2); H_dB = 20 * log10(H); plot(w_freq, H_dB); xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)'); xgrid(1);uency Response of FIR LPF using Rectangular Window');
+subplot(2, 1, 2); H_dB = 20 * log10(H); plot(w_freq, H_dB); xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)'); xgrid(1);
 
 #CALCULATIONS :
 
@@ -33,7 +33,7 @@ subplot(2, 1, 2); H_dB = 20 * log10(H); plot(w_freq, H_dB); xtitle('Magnitude Re
 
 
 # OUTPUT: 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/b85bbc15-73cb-4728-9acb-46bfe7b102e4" />
+<img width="1917" height="887" alt="image" src="https://github.com/user-attachments/assets/c330a871-c183-42d1-a2d7-67798cbdb1d7" />
 
 
 
